@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СпецХолод — Монтаж и обслуживание кондиционеров в СПб и ЛО (ООО)</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {sans: ['Inter', 'sans-serif']},
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            900: '#0c4a6e'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <div
+                    class="w-10 h-10 rounded-xl bg-brand-600 text-white flex items-center justify-center font-bold text-xl shadow-sm">
+                    ❄</div>
+                <div>
+                    <span class="block font-bold text-slate-900 leading-tight text-base sm:text-lg">СпецХолод</span>
+                    <span class="block text-xs text-slate-500">ООО • Монтаж и ТО в СПб и ЛО</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+                <a href="#calculator" class="hover:text-brand-600 transition">Подбор мощности</a>
+                <a href="#services" class="hover:text-brand-600 transition">Услуги</a>
+                <a href="#benefits" class="hover:text-brand-600 transition">Преимущества</a>
+                <a href="#contacts" class="hover:text-brand-600 transition">Заказать расчет</a>
+            </nav>
+
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="https://t.me/Maxi_mPy" target="_blank" title="Telegram"
+                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-sky-100 text-sky-600 hover:bg-sky-200 flex items-center justify-center transition font-bold text-xs">TG</a>
+                <a href="https://wa.me/79992475934" target="_blank" title="WhatsApp"
+                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-emerald-100 text-emerald-600 hover:bg-emerald-200 flex items-center justify-center transition font-bold text-xs">WA</a>
+                <a href="tel:+78120000000" class="text-right hidden sm:block">
+                    <span class="block font-bold text-slate-900 text-base hover:text-brand-600 transition">+7 (999)
+                        247-59-34</span>
+                    <span class="block text-xs text-emerald-600 font-medium">● СПб и ЛО • 09:00–21:00</span>
+                </a>
+                <button type="button" onclick="toggleMobileMenu()"
+                    class="md:hidden p-2 rounded-lg border border-slate-200 text-slate-700" aria-label="Меню">☰</button>
+            </div>
+        </div>
+
+        <div id="mobileMenu"
+            class="hidden md:hidden bg-white border-b border-slate-200 px-4 py-4 space-y-3 text-sm font-medium">
+            <a href="#calculator" onclick="toggleMobileMenu()" class="block py-1 text-slate-700">Подбор мощности</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="block py-1 text-slate-700">Услуги для дома и
+                бизнеса</a>
+            <a href="#benefits" onclick="toggleMobileMenu()" class="block py-1 text-slate-700">Выгода и гарантия ООО</a>
+            <a href="#contacts" onclick="toggleMobileMenu()" class="block py-1 text-slate-700">Контакты и заявка</a>
+            <a href="tel:+78120000000"
+                class="block pt-2 border-t border-slate-100 font-bold text-brand-600 text-base">📞 +7 (812) 000-00-00
+                (СПб и ЛО)</a>
+        </div>
+    </header>
+    <section
+        class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-brand-900 to-slate-900 text-white py-14 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+            <div class="max-w-3xl">
+                <div
+                    class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-sky-200 text-xs sm:text-sm font-medium mb-6">
+                    <span>✓ Опыт работы более 15 лет</span>
+                    <span>•</span>
+                    <span>Официальный договор с ООО</span>
+                    <span>•</span>
+                    <span>СПб и Ленобласть</span>
+                </div>
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-6">
+                    Установка и подбор кондиционеров <span class="text-sky-400">под ключ</span> от инженера
+                </h1>
+                <p class="text-base sm:text-xl text-slate-300 leading-relaxed mb-8">
+                    Поставим оборудование напрямую от дистрибьюторов <strong>по минимальной розничной цене</strong> и выполним монтаж и ремонт климатических систем любой сложности — от сплит-систем в квартирах до промышленных установок в бизнес-центрах и холодильных камер.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-12">
+                    <a href="#calculator"
+                        class="px-6 py-4 rounded-xl bg-brand-600 hover:bg-sky-500 text-white font-semibold text-center shadow-lg shadow-sky-900/30 transition">Подобрать
+                        мощность кондиционера</a>
+                    <a href="#contacts"
+                        class="px-6 py-4 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-center transition">Вызвать
+                        мастера на замер</a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 pt-8 border-t border-white/15 text-sm">
+                    <div>
+                        <div class="font-bold text-white text-base mb-1">Техника без наценки</div>
+                        <div class="text-slate-300">Поставляем сплит-системы по минимальной цене рынка с доставкой на
+                            объект</div>
+                    </div>
+                    <div>
+                        <div class="font-bold text-white text-base mb-1">Без случайных бригад</div>
+                        <div class="text-slate-300">Сам делаю замеры, подбираю технику и выполняю монтаж
+                        </div>
+                    </div>
+                    <div>
+                        <div class="font-bold text-white text-base mb-1">Официальное ООО</div>
+                        <div class="text-slate-300">Договор, безнал для бизнеса и единая гарантия на технику и работы
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="py-14 sm:py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-3">Онлайн-подбор мощности кондиционера</h2>
+                <p class="text-slate-600">Рассчитайте подходящую модель (кВт и BTU) за 10 секунд — без регистрации и ввода номера</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-6">
+                        <div>
+                            <div class="text-sm font-semibold text-slate-700 mb-2">1. Тип объекта</div>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button type="button" onclick="setRoomType('flat', this)" class="room-btn py-2.5 px-3 rounded-lg border text-sm font-medium border-brand-600 bg-brand-50 text-brand-700">Квартира</button>
+                                <button type="button" onclick="setRoomType('house', this)" class="room-btn py-2.5 px-3 rounded-lg border text-sm font-medium border-slate-200 text-slate-600 hover:bg-slate-50">Дом</button>
+                                <button type="button" onclick="setRoomType('commerce', this)" class="room-btn py-2.5 px-3 rounded-lg border text-sm font-medium border-slate-200 text-slate-600 hover:bg-slate-50">Офис / Бизнес</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-sm font-semibold text-slate-700">2. Площадь помещения</span>
+                                <div class="flex items-center gap-1.5">
+                                    <input type="number" id="areaInput" min="5" max="200" value="25" oninput="syncAreaFromInput()" class="w-20 px-2.5 py-1 text-right font-bold text-brand-600 border border-slate-300 rounded-lg focus:outline-none focus:border-brand-600">
+                                    <span class="text-sm font-bold text-slate-600">м²</span>
+                                </div>
+                            </div>
+                            <input type="range" id="areaRange" min="10" max="120" value="25" oninput="syncAreaFromRange()" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-brand-600">
+                            <div class="flex justify-between text-xs text-slate-400 mt-1">
+                                <span>10 м²</span>
+                                <span>60 м²</span>
+                                <span>120 м²</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="text-sm font-semibold text-slate-700 mb-2">3. Покупка оборудования</div>
+                            <div class="flex items-center gap-2 p-1.5 rounded-xl border border-slate-200 bg-white">
+                                <label for="needEquipment" class="p-2.5 rounded-lg hover:bg-slate-100 cursor-pointer flex items-center justify-center shrink-0">
+                                    <input type="checkbox" id="needEquipment" checked onchange="calculatePower()" class="w-5 h-5 text-brand-600 rounded cursor-pointer">
+                                </label>
+                                <span class="text-sm text-slate-700 pr-2 select-none">Нужен подбор и закупка по минимальной цене</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 rounded-xl p-6 border border-slate-200">
+                        <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Ориентировочная мощность</div>
+                        <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-2" id="resultModel">Модель 09 BTU</div>
+                        <div class="text-sm text-slate-600 mb-4">Мощность охлаждения: <strong id="resultKw" class="text-slate-900">2.6 кВт</strong></div>
+                        <p class="text-xs text-slate-500 leading-relaxed mb-6" id="resultNote">
+                            Подберем 2–3 надежные модели по минимальной розничной цене и привезем в день монтажа.
+                        </p>
+                        <a href="#contacts" onclick="applyCalcToForm()" class="block w-full py-3.5 px-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-center text-sm transition">
+                            Узнать точную стоимость под эту модель
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="services" class="py-14 sm:py-20 bg-white border-y border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-3">Выполняем монтаж любой сложности</h2>
+                <p class="text-slate-600">Работаем с квартирами на стадии ремонта, загородными домами и коммерческими
+                    объектами по договору ООО</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="rounded-2xl border border-slate-200 p-6 sm:p-8 bg-slate-50/50">
+                    <div
+                        class="inline-block px-3 py-1 rounded-lg bg-sky-100 text-brand-700 text-xs font-bold uppercase mb-4">
+                        Для квартир и частных домов</div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-4">Бытовое и скрытое кондиционирование</h3>
+                    <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+                        <li class="flex items-start gap-2.5"><span
+                                class="text-brand-600 font-bold">✓</span><span><strong>Стандартный монтаж
+                                    сплит-систем:</strong> аккуратная установка за 1 выезд с вакуумированием
+                                трассы.</span></li>
+                        <li class="flex items-start gap-2.5"><span
+                                class="text-brand-600 font-bold">✓</span><span><strong>Установка в 2 этапа во время
+                                    ремонта:</strong> штробление стен и закладка трассы на этапе черновой отделки,
+                                навеска блока после ремонта.</span></li>
+                        <li class="flex items-start gap-2.5"><span
+                                class="text-brand-600 font-bold">✓</span><span><strong>Мультисплит-системы:</strong>
+                                один внешний блок на фасаде и 2–5 внутренних блоков в разных комнатах.</span></li>
+                        <li class="flex items-start gap-2.5"><span
+                                class="text-brand-600 font-bold">✓</span><span><strong>Канальные кондиционеры:</strong>
+                                скрытый монтаж под потолком с разводкой воздуховодов по помещениям.</span></li>
+                    </ul>
+                </div>
+
+                <div class="rounded-2xl border border-slate-200 p-6 sm:p-8 bg-slate-50/50">
+                    <div
+                        class="inline-block px-3 py-1 rounded-lg bg-emerald-100 text-emerald-700 text-xs font-bold uppercase mb-4">
+                        Для бизнеса (B2B • Безнал с ООО)</div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-4">Коммерческие объекты и холод</h3>
+                    <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+                        <li class="flex items-start gap-2.5"><span
+                                class="text-emerald-600 font-bold">✓</span><span><strong>Офисы, магазины, пекарни и
+                                    гостиницы:</strong> расчет теплопритоков, подбор и монтаж полупромышленных
+                                систем.</span></li>
+                        <li class="flex items-start gap-2.5"><span
+                                class="text-emerald-600 font-bold">✓</span><span><strong>Холодильные и морозильные
+                                    камеры:</strong> сборка, монтаж и пусконаладка холодильных агрегатов.</span></li>
+                        <li class="flex items-start gap-2.5"><span
+                                class="text-emerald-600 font-bold">✓</span><span><strong>Техническое обслуживание
+                                    (ТО):</strong> антибактериальная чистка, проверка давления фреона и дренажа.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5"><span
+                                class="text-emerald-600 font-bold">✓</span><span><strong>Полный пакет
+                                    документов:</strong> выставление счета от ООО, договор, акты выполненных
+                                работ.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="portfolio" class="py-14 sm:py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-3">Примеры выполненных работ</h2>
+                <p class="text-slate-600">Реальные объекты в Санкт-Петербурге и Ленинградской области — аккуратный монтаж с соблюдением технологии</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                    <div class="aspect-[4/3] bg-slate-200 overflow-hidden">
+                        <img src="images/work1.webp" alt="Установка сплит-системы в квартире СПб"
+                             onerror="this.src='https://placehold.co'"
+                             class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs font-semibold text-brand-600 mb-1">Квартира • СПб</div>
+                        <h3 class="font-bold text-slate-900 mb-2">Монтаж сплит-системы под ключ</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">Подбор модели по минимальной цене, аккуратная прокладка трассы и вакуумирование системы.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                    <div class="aspect-[4/3] bg-slate-200 overflow-hidden">
+                        <img src="images/work2.jpg" alt="Закладка трассы кондиционера в штробе"
+                             onerror="this.src='https://placehold.co'"
+                             class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs font-semibold text-brand-600 mb-1">Мультисплит • СПб и ЛО</div>
+                        <h3 class="font-bold text-slate-900 mb-2">Монтаж наружных блоков на рамах</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">Установка и обвязка наружных блоков с виброопорами, теплоизоляция фреоновой трассы.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                    <div class="aspect-[4/3] bg-slate-200 overflow-hidden">
+                        <img src="images/work3.jpg" alt="Кондиционирование коммерческого помещения"
+                             onerror="this.src='https://placehold.co'"
+                             class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs font-semibold text-emerald-600 mb-1">Бизнес • Договор ООО</div>
+                        <h3 class="font-bold text-slate-900 mb-2">Монтаж для магазина / пекарни</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">Расчет теплопритоков, поставка полупромышленной системы по безналу и пусконаладка.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="benefits" class="py-14 sm:py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-sm">
+                <div class="max-w-3xl mb-10">
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Почему обращаются к
+                        нам</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1 mb-3">Кондиционер по минимальной цене
+                        рынка + личная ответственность мастера</h2>
+                    <p class="text-slate-600 text-sm sm:text-base">
+                        Берем на себя весь цикл работ: от инженерного расчета и закупки оборудования у официальных дистрибьюторов до пусконаладки и гарантийного обслуживания по договору.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                    <div class="p-5 rounded-xl bg-slate-50 border border-slate-100">
+                        <div class="font-bold text-slate-900 mb-2">1. Закупка напрямую у дистрибьюторов</div>
+                        <p class="text-sm text-slate-600">Берем технику у официальных поставщиков и отдаем вам по
+                            минимальной розничной цене (РРЦ), которую можно найти в интернете. Привозим сами в день
+                            монтажа.</p>
+                    </div>
+                    <div class="p-5 rounded-xl bg-slate-50 border border-slate-100">
+                        <div class="font-bold text-slate-900 mb-2">2. Персональная ответственность профессионала</div>
+                        <p class="text-sm text-slate-600">Я сам провожу замеры, делаю инженерные расчеты и выполняю
+                            монтаж. Никаких посторонних субподрядчиков.</p>
+                    </div>
+                    <div class="p-5 rounded-xl bg-slate-50 border border-slate-100">
+                        <div class="font-bold text-slate-900 mb-2">3. Единая гарантия по договору ООО</div>
+                        <p class="text-sm text-slate-600">Вы получаете официальный договор и гарантию из одних рук — и
+                            на сам кондиционер, и на качество монтажных работ.</p>
+                    </div>
+                </div>
+
+                <div class="pt-8 border-t border-slate-200">
+                    <h3 class="font-bold text-slate-900 mb-5">Как проходит работа:</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-4 gap-4 text-sm">
+                        <div class="flex items-start gap-3">
+                            <span
+                                class="w-7 h-7 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0">1</span>
+                            <div><strong>Заявка или звонок:</strong> обсуждаем задачу, площадь и бюджет.</div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span
+                                class="w-7 h-7 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0">2</span>
+                            <div><strong>Замер и расчет:</strong> определяем место блоков и фиксируем смету.</div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span
+                                class="w-7 h-7 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0">3</span>
+                            <div><strong>Поставка и монтаж:</strong> привозим технику, ставим и вакуумируем.</div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span
+                                class="w-7 h-7 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0">4</span>
+                            <div><strong>Сдача и гарантия:</strong> проверка работы, акт и договор ООО.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contacts" class="py-14 sm:py-20 bg-slate-900 text-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold mb-4">Свяжитесь с мастером напрямую</h2>
+                    <p class="text-slate-300 text-sm sm:text-base mb-8 leading-relaxed">
+                        Позвоните, напишите в мессенджер или оставьте заявку — я перезвоню, проконсультирую по надежным
+                        моделям и назову точную стоимость монтажа.
+                    </p>
+                    <div class="space-y-4 text-sm">
+                        <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+                            <div class="text-slate-400 text-xs mb-1">Телефон для консультаций и вызова на замер</div>
+                            <a href="tel:+78120000000"
+                                class="text-xl font-bold text-white hover:text-sky-400 transition">+7 (999)
+                                247-59-34</a>
+                        </div>
+                        <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+                            <div class="text-slate-400 text-xs mb-1">Регион выезда</div>
+                            <div class="font-semibold text-white">Санкт-Петербург и Ленинградская область</div>
+                        </div>
+                        <div class="flex gap-3 pt-2">
+                            <a href="https://t.me/Maxi_mPy" target="_blank"
+                                class="flex-1 py-3 px-4 rounded-xl bg-sky-600 hover:bg-sky-500 text-center font-semibold transition">Написать
+                                в Telegram</a>
+                            <a href="https://wa.me/79992475934" target="_blank"
+                                class="flex-1 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-center font-semibold transition">Написать
+                                в WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+                    <h3 class="text-xl font-bold text-slate-900 mb-1">Заказать расчет и замер</h3>
+                    <p class="text-xs text-slate-500 mb-6">Без спама — отвечает лично инженер</p>
+
+                    <div id="leadFormBox" class="space-y-4">
+                        <div>
+                            <div class="text-xs font-semibold text-slate-700 mb-1">Ваше имя *</div>
+                            <input type="text" id="clientName" placeholder="Например, Алексей"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-600">
+                        </div>
+                        <div>
+                            <div class="text-xs font-semibold text-slate-700 mb-1">Номер телефона *</div>
+                            <input type="tel" id="clientPhone" oninput="maskPhone(this, event)"
+                                placeholder="+7 (___) ___-__-__" maxlength="18"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-600">
+                        </div>
+                        <div>
+                            <div class="text-xs font-semibold text-slate-700 mb-1">Задача или параметры из калькулятора
+                            </div>
+                            <textarea id="clientComment" rows="2" placeholder="Квартира 25 м², нужен монтаж..."
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-600"></textarea>
+                        </div>
+<div class="flex items-start gap-2.5 text-xs text-slate-600">
+    <input type="checkbox" id="fz152Check" onchange="toggleSubmitButton()" class="mt-0.5 w-4 h-4 text-brand-600 rounded cursor-pointer">
+    <span>Я согласен на обработку персональных данных в соответствии с <button type="button" onclick="openPrivacyModal()" class="text-brand-600 underline">Политикой конфиденциальности (ФЗ-152)</button></span>
+</div>
+<button type="button" id="submitBtn" disabled onclick="submitLeadForm()" class="w-full py-3.5 px-6 rounded-xl bg-slate-300 text-slate-500 cursor-not-allowed font-semibold text-sm transition">
+    Отправить заявку мастеру
+</button>
+                    </div>
+
+                    <div id="formSuccess"
+                        class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm">
+                        <strong>✓ Заявка принята!</strong> Спасибо, <span id="successName"></span>. Инженер свяжется с
+                        вами в ближайшее время по указанному номеру.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-400 py-10 text-xs border-t border-slate-800">
+        <div
+            class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+            <div>
+                <div class="font-bold text-white text-sm mb-1">ООО «СПЕЦХОЛОД»</div>
+                <div>ИНН: 7816673451 • ОГРН: 1187847136894</div>
+                <div>Санкт-Петербург и Ленинградская область • Работаем с физическими и юридическими лицами</div>
+            </div>
+            <div class="sm:text-right space-y-1">
+                <div><button type="button" onclick="openPrivacyModal()" class="underline hover:text-white">Политика
+                        конфиденциальности (ФЗ-152)</button></div>
+                <div>© 2026 Все права защищены. Информация на сайте не является публичной офертой.</div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="privacyModal" class="hidden fixed inset-0 z-50 bg-slate-900/70 flex items-center justify-center p-4">
+        <div
+            class="bg-white rounded-2xl max-w-lg w-full p-6 max-h-[80vh] overflow-y-auto text-slate-700 text-sm space-y-3">
+            <div class="flex justify-between items-center border-b pb-3">
+                <h4 class="font-bold text-slate-900 text-base">Политика конфиденциальности</h4>
+                <button type="button" onclick="closePrivacyModal()"
+                    class="text-slate-400 hover:text-slate-700 text-lg font-bold">✕</button>
+            </div>
+            <p>Настоящая Политика конфиденциальности персональных данных действует в отношении всей информации, которую
+                сайт ООО «СПЕЦХОЛОД» может получить о пользователе во время использования сайта.</p>
+            <p><strong>1. Цели сбора данных:</strong> обратная связь с пользователем, консультация по подбору и монтажу
+                климатического оборудования, выезд на замер и расчет сметы.</p>
+            <p><strong>2. Обрабатываемые данные:</strong> имя пользователя и контактный номер телефона, переданные
+                добровольно через форму обратной связи в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О
+                персональных данных».</p>
+            <p><strong>3. Защита данных:</strong> персональные данные не передаются третьим лицам и используются
+                исключительно для связи представителя ООО с клиентом.</p>
+            <div class="pt-3 text-right">
+                <button type="button" onclick="closePrivacyModal()"
+                    class="px-4 py-2 rounded-lg bg-brand-600 text-white font-medium">Понятно, закрыть</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
